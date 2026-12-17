@@ -1,0 +1,25 @@
+---
+title: "Test"
+description: "Jedno zdanie, o czym jest wpis. Pokaże się na liście."
+date: 2026-12-16
+categories: [ml]
+---
+
+Wstęp w dwóch zdaniach. O czym jest wpis i co z niego wyniesie czytelnik.
+
+## Pierwszy śródtytuł
+
+Zwykły tekst. **Pogrubienie**, *kursywa*, [link](https://quarto.org).
+
+- punkt pierwszy
+- punkt drugi
+
+## Drugi śródtytuł
+
+Cytat:
+
+> Mniej ruchomych części, mniej rzeczy do zepsucia.
+
+## Podsumowanie
+
+Dwa, trzy zdania na koniec.

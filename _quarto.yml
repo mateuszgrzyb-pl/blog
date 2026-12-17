@@ -1,0 +1,40 @@
+project:
+  type: website
+
+website:
+  description: "Mateusz Grzyb — blog"
+  site-url: https://mateuszgrzyb.pl
+  title: "Mateusz Grzyb"
+  navbar:
+    pinned: false
+    search: false
+    left:
+      - href: posts.qmd
+        text: Artykuły
+      - href: index.qmd
+        text: O mnie
+
+    right:
+      - icon: github
+        href: https://github.com/mateuszgrzyb-pl/
+      - icon: linkedin
+        href: https://www.linkedin.com/in/mateusz--grzyb/
+      - icon: box-arrow-up-right
+        text: Hugging Face
+        href: https://huggingface.co/mateuszgrzyb
+      - icon: box-arrow-up-right
+        text: Kaggle
+        href: https://www.kaggle.com/mateuszgrzybpl
+  page-footer:
+    center: "© 2026 Mateusz Grzyb. Opinie i analizy własne, nie mojego pracodawcy."
+
+format:
+  html:
+    toc: false
+    theme:
+      - cosmo
+      - brand
+    css: styles.css
+
+
+

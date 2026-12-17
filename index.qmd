@@ -1,0 +1,72 @@
+---
+title: "Mateusz Grzyb"
+image: profile.jpg
+about:
+  template: jolla
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/mateusz--grzyb/
+    - icon: github
+      text: GitHub
+      href: https://github.com/mateuszgrzyb-pl/
+    - icon: box-arrow-up-right
+      text: Hugging Face
+      href: https://huggingface.co/mateuszgrzyb
+    - icon: box-arrow-up-right
+      text: Kaggle
+      href: https://www.kaggle.com/mateuszgrzybpl
+
+---
+*Principal Data Scientist · ML i LLM od problemu biznesowego do produkcji*
+
+Jestem Principal Data Scientistem w banku.
+Od ponad 10 lat zamieniam problemy biznesowe w działające modele i wdrażam je na produkcję: od scoringu i rekomendacji po modele językowe dla polskich tekstów.
+W regulowanym banku „działa” trzeba udowodnić, więc każdy model mierzę: testem A/B, benchmarkiem, przed walidatorem. Piszę tu, jak to robić, na przykładach z bankowości, finansów i życia codziennego.
+
+### Etapy kariery
+
+|  |  |
+|---|---|
+| 08.2024 – teraz | Principal Data Scientist, Alior Bank |
+| 09.2023 – 07.2024 | Executive Data Science Consultant, KPMG |
+| 01.2019 – 08.2023 | Advanced Analytics Expert, Alior Bank |
+| 07.2017 – 12.2018 | Data Scientist, ITMAGINATION |
+| 06.2015 – 06.2017 | Technology Consultant, Microsoft Polska |
+| 05.2014 – 05.2015 | Analyst, Accenture Polska |  
+
+: {.borderless tbl-colwidths="[28,72]"}
+
+### Wybrane projekty
+
+#### PROSTO: asystent upraszczający dokumenty
+*Alior Bank · 2025*
+
+Współtworzyłem asystenta, który upraszcza dokumenty w komunikacji z klientem.
+Łączy LLM, heurystyki językowe i logikę biznesową. Koszt i czas obróbki dokumentu spadły 200–300 razy. Działa produkcyjnie.
+
+#### Searchless Chess
+*Projekt własny · 2025 · [modele](https://huggingface.co/collections/mateuszgrzyb/searchless-chess-neural-intuition-models) · [kod](https://github.com/mateuszgrzyb-pl/searchless-chess) · [dane](https://huggingface.co/datasets/mateuszgrzyb/lichess-stockfish-normalized)*
+
+Silnik szachowy bez przeszukiwania drzewa gry: transformer wizualny (ViT) uczony na ocenach Stockfisha, ok. 10 mln parametrów, ok. 1960 Elo. Kod i dane są otwarte.
+
+#### Agent RAG w chmurze
+*KPMG · 2023–2024*
+
+Współtworzyłem agenta opartego na wyszukiwaniu i generowaniu odpowiedzi (Azure, modele OpenAI). Odpowiadałem za przetwarzanie dokumentów i ich dzielenie na fragmenty. Jakość odpowiedzi poprawiałem iteracyjnie, porównując warianty rozwiązania.
+
+#### NLP w modelu produkcyjnym
+*Alior Bank · 2021–2022*
+
+Wzbogaciłem model produkcyjny o sygnały z tytułów przelewów (PySpark, scikit-learn). Efekt: wzrost Gini, wdrożone w środowisku rozproszonym.
+
+#### System rekomendacji dla klientów biznesowych
+*Alior Bank · 2021*
+
+Porównałem proste, interpretowalne modele z bardziej zaawansowanymi (sieci neuronowe, NNMF).
+W teście A/B konwersja leadów wskazanych przez finalny model była względnie o ok. 160% wyższa niż w losowej grupie kontrolnej.
+
+**Wcześniej:** kompletny framework w Pythonie umożliwiający migrację banku z R i SAS (2020), model skłonności do zakupu (2019), scoring (2018).
+
+### Kontakt
+Napisz do mnie na [LinkedIn](https://www.linkedin.com/in/mateusz--grzyb/)
